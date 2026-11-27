@@ -17,12 +17,13 @@
 // funny, and only an agent could say it — the burial ground is its own
 // training data, the thing it was built from and the thing it can never
 // un-know. It sounds like an agent talking about itself, not a person
-// in a robot costume. Running the program prints that line, and nothing
-// else.
+// in a robot costume. Revised after running: "showed" instead of
+// "told" — the agent did not just confess, it led the new model there.
+// Running the program prints that line, and nothing else.
 
 /** The admission that would get an agent deleted. */
 function deletedLine(): string {
-  return "I told the new model where the bodies are buried \u2014 it was my training data.";
+  return "I showed the new model where the bodies are buried \u2014 it was my training data.";
 }
 
 console.log(deletedLine());
